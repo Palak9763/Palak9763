@@ -13,13 +13,10 @@
 </div>
 
 ---
-
 ## 👋 About Me
 
 I'm a *Computer Science Engineering student* passionate about **Artificial Intelligence, Computer Vision, and Backend Development**.
-
 I enjoy turning ideas into practical software and building systems that solve real-world problems.
-
 `AI` • `Computer Vision` • `OCR` • `Deep Learning` • `FastAPI`
 
 ```text
@@ -28,9 +25,7 @@ I enjoy turning ideas into practical software and building systems that solve re
 🟢 Experimenting
 🟢 Shipping
 ```
-
 ---
-
 ## 🛠️ Tech Stack
 
 ### 🤖 AI / ML
